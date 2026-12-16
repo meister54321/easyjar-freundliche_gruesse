@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "freundliche_gruesse",
+  "version": "1.0.0",
+  "name": "Freundliche Grüße",
+  "description": "Eine kleine EasyJar-Testmod, die beim Laden freundlich grüßt.",
+  "authors": [
+    "EasyJar"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.easyjar.freundliche_gruesse.FreundlicheGruesseMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
